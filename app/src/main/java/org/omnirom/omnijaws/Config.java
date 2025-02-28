@@ -44,7 +44,7 @@ public class Config {
         SharedPreferences prefs = PreferenceManager
                 .getDefaultSharedPreferences(context);
 
-        switch (prefs.getString(PREF_KEY_PROVIDER, "0")) {
+        switch (prefs.getString(PREF_KEY_PROVIDER, "1")) {
             default:
             case "0":
                 return new MeteoWeatherProvider(context);
@@ -59,7 +59,7 @@ public class Config {
         SharedPreferences prefs = PreferenceManager
                 .getDefaultSharedPreferences(context);
 
-        String provider = prefs.getString(PREF_KEY_PROVIDER, "0");
+        String provider = prefs.getString(PREF_KEY_PROVIDER, "1");
         switch (provider) {
             default:
             case "0":
